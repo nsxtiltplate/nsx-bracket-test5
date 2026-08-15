@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NSX Tilt License Plate Bracket | Zero-Drill Solution</title>
+  <style>
+    :root {
+      --bg-main: #0b0c0e;
+      --bg-card: #14161a;
+      --accent-red: #e60000;
+      --accent-red-hover: #cc0000;
+      --text-bright: #ffffff;
+      --text-muted: #9aa0a6;
+      --border: #262930;
+      --container-max: 1000px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-bright);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(11, 12, 14, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--text-bright);
+      text-decoration: none;
+    }
+
+    .brand span { color: var(--accent-red); }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--text-bright); }
+
+    .container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: center;
+      padding-top: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(230, 0, 0, 0.15);
+      color: var(--accent-red);
+      border: 1px solid var(--accent-red);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    .hero-subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 24px;
+    }
+
+    .product-preview-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      height: 320px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      color: var(--text-muted);
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 32px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      transition: border-color 0.2s;
+    }
+
+    .card:hover { border-color: var(--accent-red); }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: var(--text-bright);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .specs-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      background: var(--bg-card);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .specs-table td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+
+    .specs-table tr:last-child td { border-bottom: none; }
+
+    .specs-table td:first-child {
+      font-weight: 600;
+      color: var(--text-bright);
+      width: 40%;
+    }
+
+    .specs-table td:last-child {
+      color: var(--text-muted);
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent-red);
+      color: var(--text-bright);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 24px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease;
+      text-align: center;
+    }
+
+    .btn:hover { background-color: var(--accent-red-hover); }
+
+    .btn-full { display: block; width: 100%; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; }
+      h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="brand">NSX <span>TILT PLATE</span></a>
+      <ul class="nav-links">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#specs">Specs</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container hero" id="overview">
+    <div>
+      <span class="badge">Batch 01 Pre-Order</span>
+      <h1>Zero-Drill NSX Tilt License Plate Bracket</h1>
+      <p class="hero-subtitle">
+        Engineered specifically for NA1 & NA2 chassis bumpers. Protect your OEM front cover with a precision-fit, track-ready tilt and hideaway mechanism.
+      </p>
+      <a href="https://buy.stripe.com/your_stripe_link" class="btn">Reserve Batch 01 Bracket</a>
+    </div>
+    
+    <div class="product-preview-card">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#9aa0a6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+        <circle cx="8.5" cy="8.5" r="1.5"/>
+        <polyline points="21 15 16 10 5 21"/>
+      </svg>
+      <p style="margin-top: 12px; font-size: 0.85rem;">Product Photo Placement</p>
+    </div>
+  </div>
+
+  <div class="container" id="features">
+    <h2 class="section-title">Designed for Track & Street</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Zero-Drill OEM Mounting</h3>
+        <p>Attaches directly to standard factory mounting points under the front bumper with zero modifications required.</p>
+      </div>
+      <div class="card">
+        <h3>3-Position Tilt Adjustment</h3>
+        <p>Customizable tilt angles allow you to align the license plate cleanly with front bumper lines.</p>
+      </div>
+      <div class="card">
+        <h3>Slide & Tuck Mechanism</h3>
+        <p>Features a sliding hideaway system to reposition or hide the plate for track events or photography.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="specs">
+    <h2 class="section-title">Technical Specifications</h2>
+    <table class="specs-table">
+      <tr>
+        <td>Chassis Compatibility</td>
+        <td>Honda / Acura NSX (NA1 & NA2 Front Bumpers)</td>
+      </tr>
+      <tr>
+        <td>Material Construction</td>
+        <td>Precision-cut Mild Steel</td>
+      </tr>
+      <tr>
+        <td>Finish & Hardware</td>
+        <td>Powder-coated finish with full assembly hardware kit</td>
+      </tr>
+      <tr>
+        <td>Installation Method</td>
+        <td>100% Bolt-on (No drilling or cutting required)</td>
+      </tr>
+      <tr>
+        <td>In the Box</td>
+        <td>Tilt Bracket Assembly, Hardware Kit, Setup Guide</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="container" style="text-align: center; max-width: 500px;">
+    <h2>Secure Your Batch 01 Order</h2>
+    <p style="color: var(--text-muted); margin: 10px 0 20px 0; font-size: 0.9rem;">
+      Initial production runs are limited. Every unit includes the complete mounting kit and hardware.
+    </p>
+    <a href="https://buy.stripe.com/your_stripe_link" class="btn btn-full">Reserve Batch 01 Now</a>
+  </div>
+
+  <footer>
+    <p>© 2026 NSX Tilt Plate Project. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
